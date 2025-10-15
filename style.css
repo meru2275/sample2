@@ -1,0 +1,659 @@
+html {
+    font-size: 62.5%; /* 100% = 16pxなので、10pxに指定 */
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    font-size: 3.6rem;
+    text-decoration: none;
+    color: inherit;
+}
+
+h1 {
+    font-size: 6.4rem;
+    margin: 0;
+}
+
+h2 {
+    font-size: 4rem;
+    margin: 0;
+}
+
+h3 {
+    font-size: 3.6rem;
+    margin: 0;
+}
+
+p {
+    font-size: 2rem;
+    color: #676767;
+    margin: 0;
+}
+
+.btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 300px;
+    height: 80px;
+    border-radius: 15px;
+}
+
+.entry {
+    background-color: #000;
+    color: #FFF;
+}
+
+.find-job {
+    background-color: rgba(255, 255, 255, 0.5);
+    border: 2px solid #B5B5B5;
+}
+
+.top-view {
+    width: 100%;
+    height: 690px;
+    background-image: url("img/top-view.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-color: rgba(255, 255, 255, 0.6);
+    background-blend-mode: lighten;
+}
+
+.top-text-area {
+    margin-left: 60px;
+    padding-top: 135px;
+}
+
+.top-text-area h3 {
+    font-weight: normal;
+    margin: 50px 0 0 0;
+}
+
+.top-btn-area {
+    margin-left: 60px;
+    margin-top: 60px;
+    display: flex;
+    gap: 80px;
+}
+
+.benefits-top {
+    width: 100%;
+    height: 700px;
+    background-color: #FBFAFA;
+}
+
+.benefits-top-text {
+    text-align: center;
+    padding-top: 80px;
+    margin-bottom: 20px;
+}
+
+.benefits-features {
+    margin-top: 100px;
+    display: flex;
+    flex-direction: column;
+    gap: 75px;
+}
+
+.features-box {
+    display: flex;
+    justify-content: space-between;
+    gap: 3%;
+    margin: 0 4.3%;
+}
+
+.features-contents {
+    display: flex;
+    gap: 3%;
+    max-width: 530px;
+    width: 44%;
+}
+
+.features-contents-symbol img{
+    width: 100px;
+    height: auto;
+}
+
+.features-contents-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.features-contents-text h3 {
+    font-weight: normal;
+    margin: 0;
+}
+
+.features-contents-text p {
+    margin: 0;
+}
+
+.benefits-bottom {
+    width: 100%;
+    height: 1200px;
+    padding-top: 50px;
+}
+
+.benefits-image {
+    width: 66.6%;
+    margin: 0 auto;
+}
+
+.benefits-image img{
+    width: 100%;
+    margin: 0 auto;
+    border-radius: 15px;
+}
+
+.benefits-reason-text {
+    padding-left: 5%;
+    padding-top: 80px;
+}
+
+.benefits-reason-text h2 {
+    margin-bottom: 35px;
+}
+
+.benefits-reason-contents {
+    display: flex;
+    gap: 2.5%;
+    margin-bottom: 40px;
+    padding-left: 7.5%;
+}
+
+.benefits-reason-contents-number {
+    font-size: 5rem;
+}
+
+.benefits-reason-contents-text {
+    width: 800px;
+}
+
+.benefits-reason-contents-text h3{
+    margin-bottom: 15px;
+}
+
+.job-categories {
+    width: 100%;
+    height: 1700px;
+    margin: 0 auto;
+    background-color: #FBFAFA;
+}
+
+.job-categories-top-text {
+    text-align: center;
+    margin: 0 auto;
+    padding-top: 80px;
+    max-width: 1000px;
+    width: 83.3%;
+}
+
+.job-categories-list-area {
+    max-width: 1000px;
+    width: 83.3%;
+    margin: 0 auto;
+    padding-top: 50px;
+}
+
+.job-categories-list {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 50px;
+}
+
+.job-categories-list:last-child {
+    margin-bottom: 0;
+}
+
+.job-categories-box {
+    max-width: 450px;
+    width: 450px;
+    border: solid 2px #DCDCDC;
+    border-radius: 15px;
+}
+
+.job-categories-box img{
+    width: 100%;
+    padding-top: 40px;
+}
+
+.job-categories-box h3 {
+    font-weight: normal;
+}
+
+.job-categories-box-text {
+    width: 400px;
+    margin: 25px auto;
+}
+
+.job-categories-box-conditions {
+    display: flex;
+    justify-content: space-between;
+    margin: 0 15px;
+}
+
+.conditions-box {
+    width: 120px;
+    border-radius: 30px;
+    text-align: center;
+    background-color: #D9D9D9;
+}
+
+.offer-check {
+    width: 300px;
+    border-radius: 15px;
+    border: 2px solid #DCDCDC;
+    margin: 25px auto 20px auto;
+}
+
+.offer-check a {
+    font-size: 2rem;
+}
+
+.real-opinion {
+    width: 100%;
+    height: 800px;
+    background-color: #FFF;
+}
+
+.real-opinion-top-text {
+    text-align: center;
+    margin: 0 auto;
+    padding-top: 80px;
+    max-width: 1000px;
+    width: 83.3%;
+}
+
+.real-opinion-list {
+    max-width: 1000px;
+    width: 83.3%;
+    margin: 60px auto 0 auto;
+    display: flex;
+    justify-content: space-between;
+}
+
+.real-opinion-box {
+    width: 300px;
+    border: 2px solid #DCDCDC;
+    border-radius: 15px;
+}
+
+.real-opinion-box-name {
+    display: flex;
+    margin-top: 30px;
+    margin-left: 20px;
+}
+
+.real-opinion-box-name-image {
+    width: 100px;
+}
+
+.real-opinion-box-name-image img {
+    width: 100%;
+}
+
+.real-opinion-box-name-text {
+    width: 150px;
+    margin-left: 20px;
+}
+
+.real-opinion-box-name-text h3 {
+    font-size: 3.2rem;
+}
+
+.real-opinion-box-text {
+    width: 260px;
+    margin: 50px auto;
+}
+
+.call-to-action {
+    width: 100%;
+    height: 1000px;
+    background-color: #434343;
+}
+
+.CTA-top-text {
+    text-align: center;
+    margin: 0 auto;
+    padding-top: 80px;
+    max-width: 1000px;
+    width: 83.3%;
+}
+
+.CTA-top-text h2 {
+    color: #FFF;
+}
+
+.CTA-top-text P {
+    font-size: 3.2rem;
+    color: #FFF;
+}
+
+.CTA-btn-area {
+    width: 700px;
+    display: flex;
+    justify-content: space-between;
+    margin: 50px auto;
+}
+
+.entry-bottom {
+    background-color: #EEE;
+}
+
+.contact-by-phone {
+    background-color: #434343;
+    border: 1px solid #FFF;
+    color: #FFF;
+}
+
+.CTA-flow-to-work {
+    width: 1000px;
+    height: 450px;
+    margin: 0 auto;
+    background-color: #EEE;
+    border-radius: 15px;
+}
+
+.CTA-FTW-top-text {
+    width: 100%;
+    margin: 0 auto;
+    text-align: center;
+    padding-top: 50px;
+}
+
+.CTA-FTW-list {
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+    gap: 30px;
+}
+
+.CTA-FTW-box {
+    width: 300px;
+    text-align: center;
+}
+
+.CTA-FTW-box-number {
+    font-size: 5rem;
+}
+
+.CTA-FTW-box-text {
+    font-weight: normal;
+}
+
+.CTA-FTW-box-text p {
+    text-align: left;
+}
+
+footer {
+    display: flex;
+    width: 100%;
+    height: 100px;
+    background-color: #000;
+    justify-content: center;
+    align-items: center;
+}
+
+footer p {
+    color: #FFF;
+}
+
+@media screen and (max-width: 480px) {
+    h1 {
+        font-size: 2.4rem;
+    }
+
+    h2 {
+        font-size: 2.4rem;
+    }
+
+    h3 {
+        font-size: 1.6rem;
+    }
+
+    p {
+        font-size: 1.6rem;
+    }
+
+    a {
+        font-size: 1.6rem;
+    }
+
+    .btn {
+        width: 380px;
+        height: 40px;
+    }
+
+    .top-view {
+        height: 300px;
+    }
+
+    .top-text-area {
+        margin-left: 20px;
+        padding-top: 30px;
+    }
+
+    .top-text-area h3 {
+        margin-top: 10px;
+    }
+
+    .top-btn-area {
+        margin-top: 10px;
+        display: block;
+    }
+
+    .top-btn-area .entry {
+        margin-bottom: 10px;
+    }
+
+    .benefits-top {
+        height: 600px;
+    }
+
+    .benefits-top-text {
+        width: 79%;
+        margin: 0 auto;
+        padding-top: 30px;
+    }
+
+    .benefits-features {
+        display: block;
+        margin-top: 30px;
+    }
+
+    .features-box {
+        display: block;
+    }
+
+    .features-contents {
+        width: 100%;
+        margin-bottom: 30px;
+        gap: 5.4%;
+    }
+
+    .features-contents-symbol img {
+        width: 50px;
+    }
+
+    .benefits-bottom {
+        height: 800px;
+    }
+
+    .benefits-reason-text {
+        padding-top: 30px;
+        padding-left: 4.1%;
+    }
+
+    .benefits-reason-text h2 {
+        text-align: center;
+    }
+
+    .benefits-reason-contents {
+        margin-bottom: 20px;
+    }
+
+    .benefits-reason-contents-number {
+        font-size: 3rem;
+    }
+
+    .benefits-reason-contents-text {
+        width: 300px;
+        padding-top: 10px;
+    }
+
+    .benefits-reason-contents-text h3 {
+        font-size: 1.8rem;
+        margin-bottom: 5px;
+    }
+
+    .job-categories {
+        height: 2350px;
+    }
+
+    .job-categories-list-area {
+        max-width: 360px;
+        width: 75%;
+    }
+
+    .job-categories-list {
+        display: block;
+        margin-bottom: 0;
+    }
+
+    .job-categories-box {
+        width: 100%;
+        margin: 0 auto 30px auto;
+    }
+
+    .job-categories-box-text {
+        width: 300px;
+        width: 83.3%;
+    }
+
+    .conditions-box {
+        display: flex;
+        max-width: 100px;
+        width: 27.8%;
+        height: 36px;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .conditions-box p {
+        font-size: 1.4rem;
+    }
+
+    .offer-check {
+        width: 88.9%;
+    }
+
+    .offer-check a {
+        font-size: 1.4rem;
+    }
+
+    .real-opinion {
+        height: 1050px;
+    }
+
+    .real-opinion-top-text {
+        padding-top: 50px;
+    }
+
+    .real-opinion-list {
+        display: block;
+        width: 75%;
+    }
+
+    .real-opinion-box {
+        width: 100%;
+        margin-bottom: 30px;
+    }
+
+    .real-opinion-box-name-image {
+        width: 75px;
+    }
+
+    .real-opinion-box-name-text h3 {
+        font-size: 2rem;
+    }
+
+    .real-opinion-box-name-text p {
+        font-size: 1.4rem;
+        color: #676767;
+    }
+
+    .real-opinion-box-text {
+        width: 88.9%;
+        margin: 20px auto 30px auto;
+    }
+
+    .CTA-top-text {
+        padding-top: 50px;
+    }
+
+    .CTA-top-text P {
+        font-size: 1.6rem;
+    }
+
+    .CTA-btn-area {
+        display: block;
+        max-width: 320px;
+        width: 83.3%;
+        margin: 0 auto;
+    }
+
+    .entry-bottom {
+        width: 100%;
+        margin-top: 30px;
+    }
+
+    .contact-by-phone {
+        width: 100%;
+        margin-top: 20px;
+        margin-bottom: 30px;
+    }
+
+    .CTA-flow-to-work {
+        width: 83.3%;
+        height: 600px;
+    }
+
+    .CTA-FTW-top-text h3 {
+        font-size: 2.4rem;
+        font-weight: normal;
+    }
+
+    .CTA-FTW-list {
+        display: block;
+        margin-top: 30px;
+    }
+
+    .CTA-FTW-box {
+        margin: 0 auto 30px auto;
+    }
+
+    .CTA-FTW-box-number {
+        font-size: 3rem;
+    }
+
+    .CTA-FTW-box-text h3 {
+        font-size: 2rem;
+        font-weight: normal;
+    }
+
+    
+}
